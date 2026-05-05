@@ -1,3 +1,9 @@
+import nltk
+
+nltk.download('punkt')
+nltk.download('punkt_tab')
+nltk.download('stopwords')
+nltk.download('wordnet')
 import streamlit as st
 from text_cleaner import clean_text, apply_stemming, apply_lemmatization, word_frequency
 
